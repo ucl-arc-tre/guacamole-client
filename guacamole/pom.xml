@@ -203,6 +203,12 @@
 
     <dependencies>
 
+        <!-- JSR-305 nullability annotations -->
+        <dependency>
+            <groupId>com.google.code.findbugs</groupId>
+            <artifactId>jsr305</artifactId>
+        </dependency>
+
         <!-- Java servlet API -->
         <dependency>
             <groupId>javax.servlet</groupId>
